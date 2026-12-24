@@ -1,26 +1,26 @@
 {
-  "report_date": "2026-12-23",
+  "report_date": "2026-12-24",
   "portfolio_metrics": {
     "current": {
+      "net_dollar_delta": 4837.1,
+      "net_dollar_gamma": -0.4131,
+      "net_dollar_vega": -26.99,
+      "net_dollar_theta": 5730.98,
+      "total_MtM": 686605.87,
+      "daily_PnL": 668975.87
+    },
+    "prior": {
       "net_dollar_delta": 4837.97,
       "net_dollar_gamma": -0.4315,
       "net_dollar_vega": -27.25,
       "net_dollar_theta": 5681.86,
       "total_MtM": 666442.6,
-      "daily_PnL": 648812.6
-    },
-    "prior": {
-      "net_dollar_delta": 4837.54,
-      "net_dollar_gamma": -0.4224,
-      "net_dollar_vega": -27.12,
-      "net_dollar_theta": 5707.4,
-      "total_MtM": 682158.14,
       "daily_PnL": 0
     },
     "PnL_attribution": {
-      "delta_pnl": 643158.0,
-      "vega_pnl": -27.25,
-      "theta_pnl": 5681.86
+      "delta_pnl": 663271.87,
+      "vega_pnl": -26.99,
+      "theta_pnl": 5730.98
     }
   },
   "positions": [
@@ -31,16 +31,16 @@
       "expiry": "2026-04-17",
       "quantity": 10,
       "entry_price": 8.5,
-      "S": 728.7,
+      "S": 734.44,
       "T": 0.0027397260273972603,
       "sigma": 0.2,
-      "current_price": 148.76880139719958,
-      "MtM": 148768.80139719957,
-      "unrealized_PnL": 140268.80139719957,
+      "current_price": 154.5088808416424,
+      "MtM": 154508.88084164239,
+      "unrealized_PnL": 146008.88084164239,
       "dollar_delta": 1000.0,
-      "dollar_gamma": 2.2148225712446066e-102,
-      "dollar_vega": 6.444268263157118e-102,
-      "dollar_theta": -68.79731632068184
+      "dollar_gamma": 1.311405622092694e-109,
+      "dollar_vega": 3.8760272018834085e-109,
+      "dollar_theta": -68.87675133353689
     },
     {
       "ticker": "SPY",
@@ -49,16 +49,16 @@
       "expiry": "2026-04-17",
       "quantity": -5,
       "entry_price": 6.2,
-      "S": 728.7,
+      "S": 734.44,
       "T": 0.0027397260273972603,
-      "sigma": 4.341595931029494,
-      "current_price": 6.199999999531315,
-      "MtM": -3099.9999997656573,
-      "unrealized_PnL": 2.343427674134091e-07,
-      "dollar_delta": 37.969417942749,
-      "dollar_gamma": -0.43148137209810106,
-      "dollar_vega": -27.253113646644895,
-      "dollar_theta": 5912.450316466163
+      "sigma": 4.421035052265838,
+      "current_price": 6.1999999999178925,
+      "MtM": -3099.9999999589463,
+      "unrealized_PnL": 4.105382700458904e-08,
+      "dollar_delta": 37.09968089380683,
+      "dollar_gamma": -0.41305239543089256,
+      "dollar_vega": -26.98664417178801,
+      "dollar_theta": 5961.840707250279
     },
     {
       "ticker": "SPY",
@@ -67,16 +67,16 @@
       "expiry": "2026-06-19",
       "quantity": 5,
       "entry_price": 5.8,
-      "S": 728.7,
+      "S": 734.44,
       "T": 0.0027397260273972603,
       "sigma": 0.2,
-      "current_price": 128.771173859172,
-      "MtM": 64385.586929585996,
-      "unrealized_PnL": 61485.586929585996,
+      "current_price": 134.51125604307833,
+      "MtM": 67255.62802153916,
+      "unrealized_PnL": 64355.62802153915,
       "dollar_delta": 500.0,
-      "dollar_gamma": 2.840880893638093e-74,
-      "dollar_vega": 8.265853355464791e-74,
-      "dollar_theta": -35.584818786559566
+      "dollar_gamma": 1.9054673934260605e-80,
+      "dollar_vega": 5.63185281868438e-80,
+      "dollar_theta": -35.62590586217426
     },
     {
       "ticker": "QQQ",
@@ -85,16 +85,16 @@
       "expiry": "2026-04-17",
       "quantity": 8,
       "entry_price": 7.3,
-      "S": 669.19,
+      "S": 677.26,
       "T": 0.0027397260273972603,
       "sigma": 0.2,
-      "current_price": 179.2481253183238,
-      "MtM": 143398.50025465904,
-      "unrealized_PnL": 137558.500254659,
+      "current_price": 187.3181924351806,
+      "MtM": 149854.5539481445,
+      "unrealized_PnL": 144014.5539481445,
       "dollar_delta": 800.0,
-      "dollar_gamma": 9.487224071451184e-192,
-      "dollar_vega": 2.3279581793068483e-191,
-      "dollar_theta": -46.49749654777116
+      "dollar_gamma": 7.471114483755805e-207,
+      "dollar_vega": 1.8777309952961726e-206,
+      "dollar_theta": -46.55118365990769
     },
     {
       "ticker": "QQQ",
@@ -103,16 +103,16 @@
       "expiry": "2026-04-17",
       "quantity": -3,
       "entry_price": 5.1,
-      "S": 669.19,
+      "S": 677.26,
       "T": 0.0027397260273972603,
       "sigma": 0.2,
-      "current_price": 4.686784952442873e-282,
-      "MtM": -1.4060354857328618e-279,
+      "current_price": 3.5394688298630204e-300,
+      "MtM": -1.0618406489589061e-297,
       "unrealized_PnL": 1530.0,
       "dollar_delta": -0.0,
-      "dollar_gamma": -3.6842254346561265e-278,
-      "dollar_vega": -9.040286885209137e-278,
-      "dollar_theta": 9.034570156141752e-277
+      "dollar_gamma": -2.8924745750319545e-296,
+      "dollar_vega": -7.269717489208199e-296,
+      "dollar_theta": 7.2652574792988025e-295
     },
     {
       "ticker": "QQQ",
@@ -121,16 +121,16 @@
       "expiry": "2026-05-15",
       "quantity": 4,
       "entry_price": 4.9,
-      "S": 669.19,
+      "S": 677.26,
       "T": 0.0027397260273972603,
       "sigma": 0.2,
-      "current_price": 159.2504977802962,
-      "MtM": 63700.199112118484,
-      "unrealized_PnL": 61740.19911211848,
+      "current_price": 167.32056763661654,
+      "MtM": 66928.22705464662,
+      "unrealized_PnL": 64968.22705464662,
       "dollar_delta": 400.0,
-      "dollar_gamma": 8.7694900647084e-146,
-      "dollar_vega": 2.1518418844897527e-145,
-      "dollar_theta": -24.197676774860504
+      "dollar_gamma": 5.49135845394136e-159,
+      "dollar_vega": 1.38015472760682e-158,
+      "dollar_theta": -24.2256159862785
     },
     {
       "ticker": "AAPL",
@@ -139,16 +139,16 @@
       "expiry": "2026-04-17",
       "quantity": 15,
       "entry_price": 4.2,
-      "S": 341.54,
+      "S": 342.43,
       "T": 0.0027397260273972603,
       "sigma": 0.2,
-      "current_price": 121.5660970816964,
-      "MtM": 182349.1456225446,
-      "unrealized_PnL": 176049.1456225446,
+      "current_price": 122.45612721579536,
+      "MtM": 183684.19082369306,
+      "unrealized_PnL": 177384.19082369303,
       "dollar_delta": 1500.0,
       "dollar_gamma": 0.0,
       "dollar_vega": 0.0,
-      "dollar_theta": -39.14330066521553
+      "dollar_theta": -39.18849644839169
     },
     {
       "ticker": "AAPL",
@@ -157,7 +157,7 @@
       "expiry": "2026-04-17",
       "quantity": -8,
       "entry_price": 3.8,
-      "S": 341.54,
+      "S": 342.43,
       "T": 0.0027397260273972603,
       "sigma": 0.2,
       "current_price": 0.0,
@@ -175,16 +175,16 @@
       "expiry": "2026-06-19",
       "quantity": 6,
       "entry_price": 5.6,
-      "S": 341.54,
+      "S": 342.43,
       "T": 0.0027397260273972603,
       "sigma": 0.2,
-      "current_price": 111.5672833126826,
-      "MtM": 66940.36998760956,
-      "unrealized_PnL": 63580.36998760956,
+      "current_price": 112.45731481651333,
+      "MtM": 67474.388889908,
+      "unrealized_PnL": 64114.388889908005,
       "dollar_delta": 600.0,
-      "dollar_gamma": 6.18834763930743e-309,
-      "dollar_vega": 3.955441649518846e-309,
-      "dollar_theta": -16.369016641817403
+      "dollar_gamma": 4.98040741903e-313,
+      "dollar_vega": 3.1999678532e-313,
+      "dollar_theta": -16.387916696600158
     },
     {
       "ticker": "SPY",
@@ -193,44 +193,36 @@
       "expiry": "2026-06-19",
       "quantity": -4,
       "entry_price": 8.9,
-      "S": 728.7,
+      "S": 734.44,
       "T": 0.0027397260273972603,
       "sigma": 0.2,
-      "current_price": 4.175815215550495e-229,
-      "MtM": -1.670326086220198e-226,
+      "current_price": 9.650692296797498e-240,
+      "MtM": -3.8602769187189994e-237,
       "unrealized_PnL": 3560.0,
       "dollar_delta": -0.0,
-      "dollar_gamma": -2.99295101799116e-225,
-      "dollar_vega": -8.70831799749349e-225,
-      "dollar_theta": 8.702201928857903e-224
+      "dollar_gamma": -7.128609851359722e-236,
+      "dollar_vega": -2.1069519018373788e-235,
+      "dollar_theta": 2.1055040255389852e-234
     }
   ],
   "market_context": {
     "SPY": NaN,
     "QQQ": NaN,
     "AAPL": NaN,
-    "VIX": 17.350000381469727
+    "VIX": 15.680000305175781
   },
   "alerts": [],
   "is_first_run": false,
   "spot_prices": {
-    "SPY": 728.7,
-    "QQQ": 669.19,
-    "AAPL": 341.54
+    "SPY": 734.44,
+    "QQQ": 677.26,
+    "AAPL": 342.43
   },
   "limits": {
     "delta_limit": 100000.0,
     "vega_limit": 200000.0
   },
   "history": [
-    {
-      "date": "2026-11-12",
-      "total_MtM": 768113.15,
-      "daily_PnL": 750483.15,
-      "net_dollar_delta": 4833.68,
-      "net_dollar_vega": -25.92,
-      "net_dollar_theta": 5946.93
-    },
     {
       "date": "2026-11-13",
       "total_MtM": 759851.85,
@@ -462,7 +454,15 @@
       "net_dollar_delta": 4837.97,
       "net_dollar_vega": -27.25,
       "net_dollar_theta": 5681.86
+    },
+    {
+      "date": "2026-12-24",
+      "total_MtM": 686605.87,
+      "daily_PnL": 668975.87,
+      "net_dollar_delta": 4837.1,
+      "net_dollar_vega": -26.99,
+      "net_dollar_theta": 5730.98
     }
   ],
-  "generated_at": "2026-12-23T01:35:09Z"
+  "generated_at": "2026-12-24T01:42:59Z"
 }
